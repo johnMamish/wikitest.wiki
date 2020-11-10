@@ -38,8 +38,9 @@ TODO
 ## [JST-PH](http://www.jst-mfg.com/product/detail_e.php?series=199)
 ### Overview
 <img src="https://opencircuit.shop/resources/content/ZM73PGQI4ZTCWKZFFAPE/crop/900-600/Lithium-Ion-Polymer-Battery-3.7v-1250mAh-JST-PH-connector.jpg" width="100">
-<img src="" width="100">
-<img src="" width="100"><br/>
+<img src="https://www.mouser.com/images/adafruit/images/1769_spl.jpg" width="100">
+<img src="https://shop.edwinrobotics.com/2273-thickbox_default/jst-ph-5-pin-connector-set.jpg" width="100"><br/>
+
 These connectors are polarized, have a 2mm pitch, and have robust retention mechanisms. JST-PH connectors come in many different pin widths, but the 2 pin variant is common in [[LiPo battery packs|lipo_battery_packs]].
 
 ### Connector properties
