@@ -21,6 +21,9 @@ Cons:
 * No mechanical retention: they slip out easily
 * Very bulky<br/>
 
+### Board-mounted connectors
+There are many appropriate part numbers for these.
+
 ### Crimping information
 TODO
 * Recommended AWG and insulation thickness
@@ -34,6 +37,9 @@ TODO
 
 ## [JST-PH](http://www.jst-mfg.com/product/detail_e.php?series=199)
 ### Overview
+<img src="https://opencircuit.shop/resources/content/ZM73PGQI4ZTCWKZFFAPE/crop/900-600/Lithium-Ion-Polymer-Battery-3.7v-1250mAh-JST-PH-connector.jpg" width="100">
+<img src="" width="100">
+<img src="" width="100"><br/>
 These connectors are polarized, have a 2mm pitch, and have robust retention mechanisms. JST-PH connectors come in many different pin widths, but the 2 pin variant is common in [[LiPo battery packs|lipo_battery_packs]].
 
 ### Connector properties
@@ -46,6 +52,9 @@ Pros:
 Cons:
 * Strong retention makes them bad for repeated use.
 * Bulky<br/>
+
+### Board-mounted connectors
+TODO: part numbers and Digikey links
 
 ### Crimping information
 TODO
@@ -71,6 +80,9 @@ Pros:
 
 Cons:
 * Wire is too small to nicely crimp to 0.1" header
+
+### Board-mounted connectors
+TODO: part numbers and Digikey links
 
 ### Crimping information
 TODO
