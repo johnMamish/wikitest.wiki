@@ -1,6 +1,6 @@
 We use the following families of connector for standard use.
 
-We try to always have materials on hand to crimp new cables for these connector families, but whenever you can, try to buy [[pre-fab cables|pre-fab_cables]].
+We try to always have materials on hand to crimp new cables for these connector families, but whenever you can, try to buy [[pre-fab cables|pre-fab-cables]].
 
 ## 0.1" Header
 ### Overview
